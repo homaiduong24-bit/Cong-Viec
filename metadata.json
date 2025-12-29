@@ -1,0 +1,5 @@
+{
+  "name": "app quản lý công việc (phiên bản đã hoàn thiện nhất)",
+  "description": "Ứng dụng quản lý lịch làm việc tối ưu cho Content Creator với AI Auto-allocation và Notion Sync.",
+  "requestFramePermissions": []
+}
